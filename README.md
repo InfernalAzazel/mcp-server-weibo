@@ -31,11 +31,10 @@
       "args": [
         "--from",
         "git+https://github.com/InfernalAzazel/mcp-server-weibo.git",
-        "mcp-server-weibo"
-      ],
-      "env": {
-        "COOKIE": "你的微博Cookie"
-      }
+        "mcp-server-weibo",
+        "--cookie",
+        "你的微博Cookie"
+      ]
     }
   }
 }
