@@ -31,10 +31,11 @@
       "args": [
         "--from",
         "git+https://github.com/InfernalAzazel/mcp-server-weibo.git",
-        "mcp-server-weibo",
-        "--cookie",
-        "你的微博Cookie"
-      ]
+        "mcp-server-weibo"
+      ],
+      "env": {
+        "COOKIE": "你的微博 cookie"
+      },
     }
   }
 }
@@ -85,7 +86,7 @@ PORT=8080 mcp-server-weibo http
 ### 开发调试
 
 ```bash
-uv run fastmcp dev src/mcp_server_weibo/server.py
+uv run fastmcp dev inspector src/mcp_server_weibo/server.py --ui-port 3666 --server-port 3667
 ```
 
 ## 测试
